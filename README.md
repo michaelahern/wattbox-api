@@ -4,7 +4,6 @@
 [![node](https://badgen.net/npm/node/wattbox-api)](https://www.npmjs.com/package/wattbox-api)
 [![downloads](https://badgen.net/npm/dt/wattbox-api)](https://www.npmjs.com/package/wattbox-api)
 [![types](https://badgen.net/npm/types/wattbox-api)](https://www.npmjs.com/package/wattbox-api)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/michaelahern/wattbox-api)
 
 An unofficial Node.JS client library for [WattBox IP Power](https://www.snapav.com/shop/en/snapav/wattbox-ip-power) devices.
 
